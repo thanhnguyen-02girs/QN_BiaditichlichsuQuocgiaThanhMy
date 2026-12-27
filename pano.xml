@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="21089" appversion="7.1.15" hassounds="0" start="node2">
+  <panorama id="node2">
+    <input height="3017" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3017">
+      <level height="3017" predecode="0" preload="0" width="3017"/>
+      <level height="1508" predecode="0" preload="0" width="1508"/>
+      <level height="754" predecode="0" preload="0" width="754"/>
+      <level height="377" predecode="1" preload="1" width="377"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="184.128">
+      <start fov="133.085" pan="53.352" projection="4" tilt="-24.9691"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="236.76" author="" comment="" copyright="" customnodeid="" datetime="6/20/2026 3:49 PM" description="" heading="184.128" info="" latitude="15.766213" longitude="107.829138" nodeid="node2" source="" tags="Diem_47" title="Bia_di_tich_lich_su_Quoc_gia_Thanh_My"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="91.3108" id="Point01" pan="53.75" skinid="ht_node_UAV" target="-141.2/-58.6/56.8" tilt="0" title="Bia_di_tich_lich_su_Quoc_gia_Thanh_My" url="{node1}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="3020" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" overlap="1" width="3020">
+      <level height="3020" predecode="0" preload="0" width="3020"/>
+      <level height="1510" predecode="0" preload="0" width="1510"/>
+      <level height="755" predecode="0" preload="0" width="755"/>
+      <level height="377" predecode="1" preload="1" width="377"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start fov="133.085" pan="-132.992" projection="4" tilt="-28.9165"/>
+      <flyin fov="170" pan="0" projection="9" tilt="-90"/>
+      <min fovpixel="1" pan="0" tilt="-90"/>
+      <max fov="100" fovfisheye="360" fovstereographic="330" pan="360" scaletofit="1" tilt="90"/>
+    </view>
+    <userdata altitude="199.16" author="" comment="" copyright="" customnodeid="" datetime="6/20/2026 3:52 PM" description="" heading="0" info="" latitude="15.765681" longitude="107.829788" nodeid="node1" source="" tags="Diem_47" title="Bia_di_tich_lich_su_Quoc_gia_Thanh_My"/>
+    <hotspots height="20" smoothmovement="0" width="180" wordwrap="1">
+      <label background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderalpha="1" bordercolor="0x000000" borderradius="1" enabled="1" height="20" textalpha="1" textcolor="0x000000" width="180" wordwrap="1"/>
+      <polystyle backgroundalpha="0.25098" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot description="" distance="91.3108" id="Point01" pan="40.25" skinid="ht_node_UAV" target="-139.4/-46.1/126.6" tilt="-5.3" title="Bia_di_tich_lich_su_Quoc_gia_Thanh_My" url="{node2}"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" blendtime="1" delay="none" enabled="1" softedge="0" type="crossdissolve" zoomafterinfov="140" zoomafteroutfov="40" zoomfov="40" zoomin="0" zoomout="0" zoomoutpause="1" zoomspeed="2"/>
+    <autorotate delay="10.00" enabled="1" horizonfromdefview="0" nodedelay="0.00" nodefilter="" noderandom="1" returntohorizon="0.000" speed="0.100" startloaded="0" useanimation="0"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control contextfullscreen="1" contextprojections="0" contextvr="1" dblclickfullscreen="0" hideabout="0" invertcontrol="1" invertwheel="0" lockedkeyboard="0" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" rubberband="0" sensitivity="8" simulatemass="1" speedwheel="1" zoomcentercursor="1"/>
+  </panorama>
+  <masternode>
+    <userdata author="" comment="" copyright="" description="" tags="" title="Bia di tích lịch sử Quốc gia Thạnh Mỹ"/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map googlecustomstylecode="" id="Map01" index="0" mapmaxzoom="18" mapprovider="custom" mapstyle="streets" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}" title="" type="web"/>
+</tour>
